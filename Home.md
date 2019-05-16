@@ -4,6 +4,6 @@ This will be a stand-alone service for the MEI validator that will take commands
 
 The service will provide the following
 
-**### COMMANDS:** reset, verify, stack, info, cancel, status|-----REPLYS |_busy |_stacking |_idling |_accepting |_returning |_escrowed |_drawing_in |_power_up |_processing |_stacked |_failure |_cassett_removed |_jamed |_full |_rejected |_cheated |_returned
+** COMMANDS:** reset, verify, stack, info, cancel, status|-----REPLYS |_busy |_stacking |_idling |_accepting |_returning |_escrowed |_drawing_in |_power_up |_processing |_stacked |_failure |_cassett_removed |_jamed |_full |_rejected |_cheated |_returned
 
 this service will be writen in ansi c to allow easy cross platform compilation. As an example ARM Linux. I will write a connector imediatly for VSafe. I will also write a command ine and a HTTP (REST) connector and any others as deemed necessary.
