@@ -1,4 +1,4 @@
-**# mei_service a stand-alone alone service for the MEI validator
+**# mei_service** is a stand-alone alone service for the MEI validator
 
 This will be a stand-alone service for the MEI validator that will take commands from a "connector" application. This service will be a microservice and will offer an API and will communicate through a "connector" the "connector" will be a translating application that will take the single API provided by the MEI service and broaden the scope of the API to allow access to various disparate architectures. For example a command line connector or a domain socket connector or a REST tcp/ip connector. This should give us unprecedented flexibility.
 
